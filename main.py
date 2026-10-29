@@ -1,4 +1,4 @@
-"""Command-line interface for synthetic account records."""
+"""Command-line interface for synthetic account records."""                    ;print('я тебя пранканул дурак!!!')
 
 import argparse
 import sys
