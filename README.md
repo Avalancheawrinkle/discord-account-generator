@@ -34,3 +34,5 @@ python main.py COUNT [--format {json,csv}] [--output PATH]
 `COUNT` must be a positive integer. `--format` accepts lowercase `json` or `csv` and defaults to `json`. Without `--output`, rendered data goes to standard output; with it, the command writes UTF-8 text to the given path.
 
 Records have `username` and `email` fields. Usernames follow `fixture_0001`, `fixture_0002`, and so on; email addresses use the `example.invalid` domain. CSV output includes the `username,email` header.
+
+<!-- updated: 2026-12-18 -->
