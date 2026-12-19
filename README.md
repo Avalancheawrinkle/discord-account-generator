@@ -35,4 +35,4 @@ python main.py COUNT [--format {json,csv}] [--output PATH]
 
 Records have `username` and `email` fields. Usernames follow `fixture_0001`, `fixture_0002`, and so on; email addresses use the `example.invalid` domain. CSV output includes the `username,email` header.
 
-<!-- updated: 2026-12-18 -->
+<!-- updated: 2026-12-19 -->
